@@ -71,6 +71,7 @@ A curated list of practical AI agents, agentic frameworks, and tools for develop
 - [**Open WebUI**](https://github.com/open-webui/open-webui) — Self-hosted web interface for LLMs with support for Ollama, OpenAI-compatible APIs, and multi-user setups.
 - [**LocalAI**](https://github.com/mudler/LocalAI) — Drop-in replacement for the OpenAI API that runs models locally on consumer hardware without a GPU.
 - [**GPT4All**](https://github.com/nomic-ai/gpt4all) — Desktop application by Nomic AI for running local LLMs privately with no data leaving your device.
+- [**TheoremOS**](https://github.com/HuggingMath/theorem-os) — Self-hosted workbench and CLI for mathematical research agents, with Lean 4 checks for candidate proofs.
 
 ## Guides & Patterns
 
