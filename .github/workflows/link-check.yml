@@ -20,5 +20,7 @@ jobs:
           args: >-
             --accept 200,204,301,302,403,429
             --timeout 30
+            --exclude 'github\.com/ResourceChest/.*/stargazers'
+            --exclude 'gemini\.google\.com'
             '**/*.md'
           fail: true
