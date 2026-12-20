@@ -82,6 +82,7 @@ A curated list of practical AI agents, agentic frameworks, and tools for develop
 - [**Consensus**](https://consensus.app/) — AI-powered academic search engine that surfaces evidence-based answers from peer-reviewed research.
 - [**Grok**](https://grok.com/) — xAI's conversational AI with real-time access to X (Twitter) data and current events.
 - [**NotebookLM**](https://notebooklm.google.com/) — Google's AI-powered notebook that grounds responses in your uploaded documents for focused research.
+- [**ReMynd**](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Automation & Workflow Agents
 
